@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+}
+
+/* Light mode (default) */
+.app {
+  background-color: #ffffff;
+  color: #000000;
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode */
+.app.dark {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+
+  background-color: white;
+  color: black;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+/* Dark mode button style */
+.app.dark .theme-toggle {
+  background-color: #1e293b;
+  color: white;
+  border-color: #334155;
+}
+.theme-toggle:hover {
+  transform: scale(1.05);
+}
